@@ -1,0 +1,6 @@
+@_3task_HostAddress = http://localhost:5261
+
+GET {{_3task_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
