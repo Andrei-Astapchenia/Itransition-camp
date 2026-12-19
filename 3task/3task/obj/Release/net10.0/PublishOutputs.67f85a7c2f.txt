@@ -1,0 +1,9 @@
+D:\ITransition\3task\out\3task.exe
+D:\ITransition\3task\out\appsettings.Development.json
+D:\ITransition\3task\out\appsettings.json
+D:\ITransition\3task\out\3task.dll
+D:\ITransition\3task\out\3task.deps.json
+D:\ITransition\3task\out\3task.runtimeconfig.json
+D:\ITransition\3task\out\3task.pdb
+D:\ITransition\3task\out\Microsoft.AspNetCore.OpenApi.dll
+D:\ITransition\3task\out\Microsoft.OpenApi.dll
