@@ -1,0 +1,6 @@
+@_4task_HostAddress = http://localhost:5160
+
+GET {{_4task_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

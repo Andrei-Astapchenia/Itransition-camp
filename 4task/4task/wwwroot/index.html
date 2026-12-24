@@ -1,0 +1,41 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Is Rock Paper Scissors?</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="game__header">
+        <h1 class="game__title">Wanna play rock paper scissors?</h1>
+        <button id="settings-button" class="game__settings-button">Settings</button>
+    </header>
+    <main class="game__main">
+        <div class="game__grid">
+            <section class="game__left">
+                <button id="game-start" class="game__start-button">Start Game</button>
+                <div id="hmac-display" class="game__hmac-display"></div>
+                <div id="player-choices" class="game__choices"></div>
+            </section>
+
+            <section class="game__right">
+                <img id="result-image" class="game__result-image" src="" alt="" hidden>
+                <div id="result-text" class="game__result-text"></div>
+            </section>
+        </div>
+    </main>
+
+    <dialog id="settings-menu" class="settings__dialog">
+        <h2 class="settings__title">Settings</h2>
+        <p class="settings__hint">Drag to reorder "what beats what".</p>
+        <div id="settings-choices-list" class="settings__choices-list"></div>
+        <button id="settings-add-choice" class="settings__add-button">Add Move</button>
+        <div class="settings__actions">
+            <button id="settings-save-button" class="settings__save-button">Save</button>
+            <button id="settings-cancel-button" class="settings__cancel-button">Cancel</button>
+        </div>
+    </dialog>
+
+    <script src="js/game.js"></script>
+</body>
+</html>

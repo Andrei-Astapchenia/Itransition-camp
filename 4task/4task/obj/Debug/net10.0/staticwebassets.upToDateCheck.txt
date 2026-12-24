@@ -1,0 +1,8 @@
+wwwroot\css\style.css
+wwwroot\images\lose.png
+wwwroot\images\win.png
+wwwroot\index.html
+wwwroot\js\game.js
+D:\ITransition\4task\4task\wwwroot\css\style.css
+D:\ITransition\4task\4task\wwwroot\index.html
+D:\ITransition\4task\4task\wwwroot\js\game.js
